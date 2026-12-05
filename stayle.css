@@ -1,0 +1,35 @@
+*{
+    font-family: "Google Sans", sans-serif;
+    
+    box-sizing: border-box;
+}
+img{
+    height: 400px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.744);
+    border-radius: 50px;
+    margin: 5px;
+}
+span{
+    color: rgb(102, 0, 255);
+}
+p{
+    font-size: 25px;
+}
+b{
+    font-size: 30px;
+}
+.col{
+    background-color: rgba(237, 237, 237, 0.999);
+    width: 78%;
+}
+.tar{
+    background-color: rgba(236, 251, 255, 0.554);
+    border-radius: 50px;
+    padding: 20px;
+    border: 1px black solid;
+    margin: 10px;
+    display: flex;
+}
+#tt{
+    display: block;
+}
