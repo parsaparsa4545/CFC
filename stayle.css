@@ -1,35 +1,133 @@
-*{
-    font-family: "Google Sans", sans-serif;
-    
+* {
+    font-family: "Rubik", sans-serif;
     box-sizing: border-box;
+    margin: 0;
 }
-img{
+
+html {
+    scroll-behavior: smooth;
+}
+
+.zamin {
+    margin-top: 10px;
+    background-image: url(/zamin.webp);
+    background-size: 100%;
+    height: 690px;
+    text-align: center;
+}
+
+.zam {
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(15px);
+    color: aliceblue;
+    font-size: 100px;
+    padding: 20%;
+}
+
+nav {
+    position: fixed;
+    backdrop-filter: blur(15px);
+    background-color: #04051bdd;
+    width: 100%;
+    z-index: 1000;
+    top: 0;
+    padding: 25px;
+}
+
+.kl {
+    height: 200px;
+}
+
+nav a {
+    padding: 20px;
+    margin: 10px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+nav a:hover {
+    background-color: #d1e7ff;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.281);
+}
+
+img {
     height: 400px;
     box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.744);
     border-radius: 50px;
     margin: 5px;
 }
-span{
+
+span {
     color: rgb(102, 0, 255);
 }
-p{
+
+p {
     font-size: 25px;
+
 }
-b{
+
+b {
     font-size: 30px;
 }
-.col{
+
+.col {
     background-color: rgba(237, 237, 237, 0.999);
-    width: 78%;
+
 }
-.tar{
-    background-color: rgba(236, 251, 255, 0.554);
+
+.tar {
+    background-color: rgba(193, 210, 230, 0.554);
     border-radius: 50px;
     padding: 20px;
     border: 1px black solid;
     margin: 10px;
     display: flex;
+    transition: 1s;
 }
-#tt{
+
+.tar:hover {
+    background-color: rgb(201, 216, 231);
+}
+
+#tt {
     display: block;
+}
+
+.taj {
+    text-align: center;
+    padding: 10px;
+}
+
+.toz {
+    justify-content: center;
+    display: flex;
+
+    p {
+        background-image: linear-gradient(rgb(201, 216, 231), rgb(105, 174, 221));
+        transition: 0.5s;
+        display: flex;
+        font-size: 28px;
+        text-align: center;
+        padding: 20px;
+        align-items: center;
+        justify-content: center;
+        margin: 10px;
+        border: solid black 1px;
+        border-radius: 50px;
+        width: 330px;
+        height: 330px;
+        margin-top: 10px;
+    }
+}
+
+.toz p:hover {
+    transform: scale(1.09);
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.388);
+}
+
+.taj b{
+    
 }
