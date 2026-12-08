@@ -86,6 +86,7 @@ b {
     margin: 10px;
     display: flex;
     transition: 1s;
+    border-top: #2c3e9f 5px solid;
 }
 
 .tar:hover {
@@ -126,4 +127,137 @@ b {
 .toz p:hover {
     transform: scale(1.09);
     box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.388);
+}
+
+.maga {
+    display: flex;
+    justify-content: center;
+
+    img {
+        height: 300px;
+        border-radius: 10px;
+    }
+}
+
+.maghalat {
+    text-align: center;
+    background-color: rgb(241, 246, 251);
+
+    h2 {
+        font-size: 50px;
+        margin: 10px;
+    }
+}
+
+.mag {
+    background-color: #d1e7ff;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+    transition: 0.2s;
+    border-radius: 10px;
+}
+
+.mag:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.421);
+}
+
+footer {
+    text-align: center;
+    background-color: #d1e7ff;
+    height: 100px;
+}
+
+.ol {
+    padding: 20px;
+}
+
+.sources-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Tahoma', 'Vazirmatn', sans-serif;
+    font-size: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.sources-table thead {
+    background: linear-gradient(135deg, #4a6cf7, #2c3e9f);
+    color: #fff;
+}
+
+.sources-table th,
+.sources-table td {
+    padding: 14px 18px;
+    text-align: right;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.sources-table th {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.sources-table tbody tr {
+    background: #fff;
+    transition: background 0.2s ease;
+}
+
+.sources-table tbody tr:nth-child(even) {
+    background: #f7f9fc;
+}
+
+.sources-table tbody tr:hover {
+    background: #eef3ff;
+}
+
+.sources-table a {
+    color: #2c5cc5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.sources-table a:hover {
+    text-decoration: underline;
+}
+
+/* حالت موبایل */
+@media (max-width: 600px) {
+
+    .sources-table,
+    .sources-table thead,
+    .sources-table tbody,
+    .sources-table th,
+    .sources-table td,
+    .sources-table tr {
+        display: block;
+    }
+
+    .sources-table thead {
+        display: none;
+    }
+
+    .sources-table tr {
+        margin-bottom: 15px;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 8px;
+    }
+
+    .sources-table td {
+        border: none;
+        padding: 8px 12px;
+    }
+
+    .sources-table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        color: #4a6cf7;
+        display: block;
+        margin-bottom: 4px;
+    }
 }
